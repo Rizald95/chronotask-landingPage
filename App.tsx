@@ -13,10 +13,8 @@ const App: React.FC = () => {
   return (
     <div className="min-h-screen bg-dot-pattern font-sans text-slate-900 overflow-x-hidden">
       <Navbar />
-      <main className="w-full flex flex-col gap-0 md:gap-10">
-        <FadeInSection>
+      <main className="w-full flex flex-col gap-0 md:gap-10">   
           <Hero />
-        </FadeInSection>
         <FadeInSection>
           <SolutionsSection />
         </FadeInSection>
